@@ -45,7 +45,7 @@
           "name": "t:names.slide",
           "settings": {
             "media_type_1": "image",
-            "image_1": "shopify://shop_images/homepage-banner-winter-styles-25-4.jpg",
+            "image_1": "shopify://shop_images/homepage-banner-fall-winter-26-kaitlin-red.jpg",
             "link": "shopify://collections/new-arrivals-women-fall-winter",
             "link_label": "",
             "open_in_new_tab": false,
@@ -71,8 +71,8 @@
         }
       },
       "block_order": [
-        "slide_L763UQ",
-        "slide_qBH8Wj"
+        "slide_qBH8Wj",
+        "slide_L763UQ"
       ],
       "name": "t:names.slideshow_full_frame",
       "settings": {
