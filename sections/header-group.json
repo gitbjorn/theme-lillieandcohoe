@@ -27,9 +27,24 @@
             "text_color": "#ffffff"
           },
           "blocks": {}
+        },
+        "announcement_canadian": {
+          "type": "_announcement",
+          "settings": {
+            "text": "Canadian Owned & Woman Owned",
+            "link": "",
+            "font": "var(--font-body--family)",
+            "font_size": "0.75rem",
+            "weight": "",
+            "letter_spacing": "normal",
+            "case": "none",
+            "text_color": "#ffffff"
+          },
+          "blocks": {}
         }
       },
       "block_order": [
+        "announcement_canadian",
         "announcement_BxgCk9"
       ],
       "name": "t:names.announcement_bar",
