@@ -12,34 +12,6 @@
     "slideshow_G4LP9h": {
       "type": "slideshow",
       "blocks": {
-        "slide_L763UQ": {
-          "type": "_slide",
-          "settings": {
-            "media_type_1": "image",
-            "image_1": "shopify://shop_images/homepage-banner-winter-styles-25-3.jpg",
-            "link": "shopify://collections/wet-weater",
-            "link_label": "",
-            "open_in_new_tab": false,
-            "content_direction": "column",
-            "vertical_on_mobile": true,
-            "horizontal_alignment": "flex-start",
-            "vertical_alignment": "center",
-            "align_baseline": false,
-            "horizontal_alignment_flex_direction_column": "center",
-            "vertical_alignment_flex_direction_column": "center",
-            "gap": 0,
-            "background_color": "",
-            "toggle_overlay": false,
-            "overlay_color": "#00000026",
-            "overlay_style": "solid",
-            "gradient_direction": "to top",
-            "padding-block-start": 0,
-            "padding-block-end": 0,
-            "padding-inline-start": 0,
-            "padding-inline-end": 0
-          },
-          "blocks": {}
-        },
         "slide_qBH8Wj": {
           "type": "_slide",
           "name": "t:names.slide",
@@ -66,6 +38,34 @@
             "padding-block-end": 48,
             "padding-inline-start": 48,
             "padding-inline-end": 48
+          },
+          "blocks": {}
+        },
+        "slide_L763UQ": {
+          "type": "_slide",
+          "settings": {
+            "media_type_1": "image",
+            "image_1": "shopify://shop_images/homepage-banner-winter-styles-25-3.jpg",
+            "link": "shopify://collections/wet-weater",
+            "link_label": "",
+            "open_in_new_tab": false,
+            "content_direction": "column",
+            "vertical_on_mobile": true,
+            "horizontal_alignment": "flex-start",
+            "vertical_alignment": "center",
+            "align_baseline": false,
+            "horizontal_alignment_flex_direction_column": "center",
+            "vertical_alignment_flex_direction_column": "center",
+            "gap": 0,
+            "background_color": "",
+            "toggle_overlay": false,
+            "overlay_color": "#00000026",
+            "overlay_style": "solid",
+            "gradient_direction": "to top",
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
           },
           "blocks": {}
         }
@@ -266,7 +266,7 @@
               "type": "product-card",
               "name": "t:names.product_card",
               "settings": {
-                "product": "lake-country-pamela",
+                "product": "wool-classic-kaitlin-1",
                 "product_card_gap": 4,
                 "width": "fill",
                 "custom_width": 100,
@@ -404,7 +404,7 @@
               "type": "product-card",
               "name": "t:names.product_card",
               "settings": {
-                "product": "chambray-dyllan-animal",
+                "product": "black-tan-tam-1",
                 "product_card_gap": 4,
                 "width": "fill",
                 "custom_width": 100,
@@ -542,7 +542,7 @@
               "type": "product-card",
               "name": "t:names.product_card",
               "settings": {
-                "product": "cap-collection-penny-burlap",
+                "product": "mohair-dyllan-1",
                 "product_card_gap": 4,
                 "width": "fill",
                 "custom_width": 100,
@@ -680,7 +680,7 @@
               "type": "product-card",
               "name": "t:names.product_card",
               "settings": {
-                "product": "seersucker-nora",
+                "product": "wool-classic-perry-1",
                 "product_card_gap": 4,
                 "width": "fill",
                 "custom_width": 100,
