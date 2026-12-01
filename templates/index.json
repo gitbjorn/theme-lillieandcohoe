@@ -542,7 +542,7 @@
               "type": "product-card",
               "name": "t:names.product_card",
               "settings": {
-                "product": "mohair-dyllan-1",
+                "product": "black-tan-dyllan",
                 "product_card_gap": 4,
                 "width": "fill",
                 "custom_width": 100,
